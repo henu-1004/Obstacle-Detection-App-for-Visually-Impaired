@@ -20,20 +20,13 @@
 ## 🖼️ Preview
 
 <p align="center">
-  <img src="./images/preview-detection.png" width="700">
+  <img src="./images/ex.png" width="700">
 </p>
 
 <p align="center">
   <em>Object detection and risk visualization preview</em>
 </p>
 
-<p align="center">
-  <img src="./images/preview-app.png" width="350">
-</p>
-
-<p align="center">
-  <em>Mobile application execution preview</em>
-</p>
 
 ---
 
@@ -47,7 +40,6 @@
 | 서현우 | Planning / Research / Documentation |
 | 서재민 | Planning / Research / Documentation |
 
-> 본 README는 fork 레포지토리에 포트폴리오용으로 정리한 문서입니다.  
 > 구현 코드의 주요 작성자는 원본 레포지토리 기여자를 따르며, 본인은 아이디어 구체화, 기술 조사, 비교 분석, 보고서 구성 측면에서 참여했습니다.
 
 ---
@@ -354,25 +346,6 @@ python app.py
 
 기술 조사와 논문 비교 과정에서는 YOLOv8, MiDaS, Kalman Filter가 각각 독립적으로 사용되는 기술이 아니라,  
 위험도 계산이라는 하나의 목적을 위해 결합될 수 있다는 점을 확인했습니다.
-
----
-
-## 🔗 Original Repository
-
-본 레포지토리는 팀 프로젝트 원본 레포지토리를 fork하여 포트폴리오용 README를 정리한 것입니다.
-
-- Original Repository: `원본 레포지토리 링크 입력`
-
----
-
-## 🔐 Repository Policy
-
-본 레포지토리는 캡스톤디자인 팀 프로젝트의 포트폴리오용 정리 문서입니다.
-
-본인은 기획, 기술 조사, 논문 비교, 보고서 구성 측면에서 참여했으며,  
-구현 코드의 주요 작성자는 원본 레포지토리 기여자를 따릅니다.
-
-필요한 경우 원본 레포지토리의 라이선스와 팀 프로젝트 공개 범위를 우선합니다.
 
 ---
 
