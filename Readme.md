@@ -20,7 +20,7 @@
 ## 🖼️ Preview
 
 <p align="center">
-  <img src="./images/ex.png" width="700">
+  <img src="./images/ex.png" width="450">
 </p>
 
 <p align="center">
