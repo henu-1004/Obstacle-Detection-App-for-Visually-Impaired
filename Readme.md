@@ -45,6 +45,7 @@
 | 김성연 | Team Member |
 | 김남규 | Team Member |
 | 서현우 | Planning / Research / Documentation |
+| 서재민 | Planning / Research / Documentation |
 
 > 본 README는 fork 레포지토리에 포트폴리오용으로 정리한 문서입니다.  
 > 구현 코드의 주요 작성자는 원본 레포지토리 기여자를 따르며, 본인은 아이디어 구체화, 기술 조사, 비교 분석, 보고서 구성 측면에서 참여했습니다.
